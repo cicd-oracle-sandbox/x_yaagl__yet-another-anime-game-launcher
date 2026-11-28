@@ -1,0 +1,4 @@
+upstream: https://github.com/yaagl/yet-another-anime-game-launcher
+commit: 367f88c5707653e714659e9057f185ffa69ac2c0
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
